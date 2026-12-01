@@ -6,8 +6,8 @@ tagline: "Thoughts and observations on product management, travel, and life."
 description: "Thoughts and observations on product management, travel, and life."
 author: Ryan
 copyright: "© 2024 ProductRyan. All rights reserved."
-url: https://productryan.github.io
-baseurl: "/productryan-site"
+url: https://productryan.com
+baseurl: ""
 
 # Theme
 # Using the GitHub Pages-supported Minima theme
