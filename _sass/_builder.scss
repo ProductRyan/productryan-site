@@ -1238,6 +1238,45 @@
   padding: 52px 0 40px;
 }
 
+.about-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  gap: 48px;
+  align-items: center;
+}
+
+.about-portrait {
+  width: 260px;
+  aspect-ratio: 1 / 1;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: var(--b-subtle);
+  border: 1px solid var(--b-border);
+  box-shadow: var(--b-shadow);
+  justify-self: end;
+}
+
+.about-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+@media (max-width: 780px) {
+  .about-hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .about-portrait {
+    order: -1;
+    width: 156px;
+    justify-self: start;
+  }
+}
+
 .subpage-title {
   font-size: clamp(2rem, 4.2vw, 2.85rem);
 }

@@ -13,16 +13,21 @@ description: "About Ryan O'Connell — EdTech product leader, hands-on AI builde
 
     <!-- ABOUT HERO -->
     <section class="builder-hero subpage-hero" aria-labelledby="about-title">
-      <div class="builder-hero-copy">
-        <p class="builder-eyebrow">Ryan O&rsquo;Connell &middot; About &amp; Bio</p>
-        <h1 id="about-title" class="builder-title subpage-title">Product leader, builder, and proud Hoosier.</h1>
-        <p class="builder-lead">
-          Ryan is a proud <a class="inline-accent-link" href="http://en.wikipedia.org/wiki/Hoosier" target="_blank" rel="noopener">Hoosier</a> living in Reading, MA who improves the lives of students, educators, and families through EdTech during the day and tries his darnedest to be a superhero to his family all the time.
-        </p>
-        <div class="builder-hero-actions">
-          <a href="{{ '/' | relative_url }}" class="btn-primary">View Builder Portfolio</a>
-          <a href="https://www.linkedin.com/in/productryan/" class="btn-secondary" target="_blank" rel="noopener">Connect on LinkedIn</a>
-          <a href="{{ gh_meta.profileUrl }}" class="btn-ghost" target="_blank" rel="noopener">GitHub @{{ gh_meta.username }} &rarr;</a>
+      <div class="about-hero-grid">
+        <div class="builder-hero-copy">
+          <p class="builder-eyebrow">Ryan O&rsquo;Connell &middot; About &amp; Bio</p>
+          <h1 id="about-title" class="builder-title subpage-title">Product leader, builder, and proud Hoosier.</h1>
+          <p class="builder-lead">
+            Ryan is a proud <a class="inline-accent-link" href="http://en.wikipedia.org/wiki/Hoosier" target="_blank" rel="noopener">Hoosier</a> living in Reading, MA who improves the lives of students, educators, and families through EdTech during the day and tries his darnedest to be a superhero to his family all the time.
+          </p>
+          <div class="builder-hero-actions">
+            <a href="{{ '/' | relative_url }}" class="btn-primary">View Builder Portfolio</a>
+            <a href="https://www.linkedin.com/in/productryan/" class="btn-secondary" target="_blank" rel="noopener">Connect on LinkedIn</a>
+            <a href="{{ gh_meta.profileUrl }}" class="btn-ghost" target="_blank" rel="noopener">GitHub @{{ gh_meta.username }} &rarr;</a>
+          </div>
+        </div>
+        <div class="about-portrait">
+          <img src="{{ '/assets/images/ryan-headshot.jpg' | relative_url }}" alt="Illustrated portrait of Ryan O'Connell" width="1024" height="1024">
         </div>
       </div>
     </section>
