@@ -1,0 +1,23 @@
+- org: "ParentSquare"
+  metric: "$100M ARR · K-12"
+  role: "Senior Director of Product"
+  summary: "Player-coach leading K-12 communications, admin tools, and Smart Sites while driving AI-assisted SDLC evolution and shipping internal tools."
+  url: "https://www.parentsquare.com/"
+
+- org: "Open edX / edX"
+  metric: "Fast Company 2024 AI"
+  role: "Senior Director of Product"
+  summary: "Delivered edX's first generative AI learning assistant across a 2M+ MAU portfolio and drove 30%+ supply-side platform cost reductions."
+  url: "https://press.edx.org/edx-on-fast-company-2024-most-innovative-list-for-ai"
+
+- org: "edX MicroBachelors"
+  metric: "0 → 300K+ Learners"
+  role: "Senior Product Manager"
+  summary: "Launched online degree-completion program and app; achieved the quickest path to positive profit margin in company history."
+  url: "https://www.edx.org/bachelors/microbachelors"
+
+- org: "Anthology (Campus Labs)"
+  metric: "60K → 4M+ Students"
+  role: "Senior Product Manager"
+  summary: "Owned a 7-application B2B2C portfolio ($14M ARR) serving 700+ higher-ed institutions and led an acquired-competitor integration."
+  url: "https://www.anthology.com/products/lifecycle-engagement/enrollment-and-retention/anthology-engage"
