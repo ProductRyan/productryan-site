@@ -13,7 +13,7 @@ description: "About Ryan O'Connell — EdTech product leader, hands-on AI builde
 
     <!-- ABOUT HERO -->
     <section class="builder-hero subpage-hero" aria-labelledby="about-title">
-      <p class="builder-eyebrow">Ryan O&rsquo;Connell &middot; About &amp; Bio</p>
+      <p class="builder-eyebrow">Sheet 02 &middot; Ryan O&rsquo;Connell &middot; About &amp; Bio</p>
       <h1 id="about-title" class="builder-title subpage-title about-headline">Product leader, builder, and proud Hoosier.</h1>
       <div class="about-hero-grid">
         <div class="about-bio-copy">
@@ -36,6 +36,7 @@ description: "About Ryan O'Connell — EdTech product leader, hands-on AI builde
     <section id="impact" class="builder-section" aria-labelledby="impact-heading">
       <div class="section-header">
         <div>
+          <span class="section-fig-label">Fig. 01 &middot; Track Record</span>
           <h2 id="impact-heading" class="section-title">Product Leadership at Scale</h2>
           <p class="section-subtitle">
             Hands-on building grounded in a decade and a half of leading mission-critical EdTech platforms, teams, and P&amp;Ls.
@@ -59,6 +60,7 @@ description: "About Ryan O'Connell — EdTech product leader, hands-on AI builde
     <section class="builder-section builder-section--last" aria-labelledby="background-heading">
       <div class="section-header">
         <div>
+          <span class="section-fig-label">Fig. 02 &middot; Outside the Roadmap</span>
           <h2 id="background-heading" class="section-title">Background &amp; Community</h2>
           <p class="section-subtitle">
             A few highlights from outside the roadmap &mdash; education, public speaking, and civic roots.

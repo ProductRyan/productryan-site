@@ -12,7 +12,7 @@ description: "Personal blog articles by Ryan O'Connell on product management, tr
     <!-- BLOG HERO -->
     <section class="builder-hero subpage-hero" aria-labelledby="blog-title">
       <div class="builder-hero-copy">
-        <p class="builder-eyebrow">Ryan O&rsquo;Connell &middot; Writing</p>
+        <p class="builder-eyebrow">Sheet 03 &middot; Ryan O&rsquo;Connell &middot; Writing Archive</p>
         <h1 id="blog-title" class="builder-title subpage-title">Blog</h1>
         <p class="builder-lead">
           Thoughts, observations, and stories on product management, travel, technology, and life.
@@ -31,6 +31,7 @@ description: "Personal blog articles by Ryan O'Connell on product management, tr
     <section class="builder-section builder-section--last" aria-labelledby="articles-heading">
       <div class="section-header">
         <div>
+          <span class="section-fig-label">Fig. 01 &middot; Published Essays</span>
           <h2 id="articles-heading" class="section-title">Articles</h2>
           <p class="section-subtitle">
             Archive of posts spanning EdTech, travel tips, hardware tinkering, and personal essays.
