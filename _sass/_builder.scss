@@ -10,7 +10,7 @@
 
 .builder-body .site-header {
   background-color: #fafaf8;
-  border-top: 3px solid #990000;
+  border-top: 3px solid #1b4d3e;
   border-bottom: 1px solid #e5e5e0;
 }
 
@@ -33,12 +33,12 @@
 }
 
 .builder-body .site-nav .page-link:hover {
-  color: #990000;
+  color: #1b4d3e;
   text-decoration: none;
 }
 
 .builder-body .site-nav .page-link.is-current {
-  color: #990000;
+  color: #1b4d3e;
   font-weight: 700;
 }
 
@@ -61,22 +61,22 @@
   --b-ink: #14171a;
   --b-ink-2: #4b5563;
   --b-muted: #6b7280;
-  --b-accent: #990000;
-  --b-accent-hover: #750000;
-  --b-accent-soft: #fcf2f2;
-  --b-accent-border: #eccccc;
+  --b-accent: #1b4d3e;
+  --b-accent-hover: #12352a;
+  --b-accent-soft: #eef4f1;
+  --b-accent-border: #c5d8cf;
   --b-shadow: 0 1px 2px rgba(20, 23, 26, 0.04), 0 4px 16px rgba(20, 23, 26, 0.03);
   --b-shadow-hover: 0 2px 6px rgba(20, 23, 26, 0.06), 0 10px 26px rgba(20, 23, 26, 0.06);
   --b-font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
   --b-font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
   --b-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  // Crimson contribution intensity scale
+  // Dark forest green contribution intensity scale
   --gh-0: #ebedf0;
-  --gh-1: #f2c6c6;
-  --gh-2: #d96b6b;
-  --gh-3: #b52121;
-  --gh-4: #7d0000;
+  --gh-1: #c6dbd2;
+  --gh-2: #6fa38e;
+  --gh-3: #2f6f57;
+  --gh-4: #143d2f;
 
   color: var(--b-ink);
   font-family: var(--b-font-body);
