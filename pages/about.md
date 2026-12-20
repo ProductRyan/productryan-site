@@ -13,10 +13,10 @@ description: "About Ryan O'Connell — EdTech product leader, hands-on AI builde
 
     <!-- ABOUT HERO -->
     <section class="builder-hero subpage-hero" aria-labelledby="about-title">
+      <p class="builder-eyebrow">Ryan O&rsquo;Connell &middot; About &amp; Bio</p>
+      <h1 id="about-title" class="builder-title subpage-title about-headline">Product leader, builder, and proud Hoosier.</h1>
       <div class="about-hero-grid">
-        <div class="builder-hero-copy">
-          <p class="builder-eyebrow">Ryan O&rsquo;Connell &middot; About &amp; Bio</p>
-          <h1 id="about-title" class="builder-title subpage-title">Product leader, builder, and proud Hoosier.</h1>
+        <div class="about-bio-copy">
           <p class="builder-lead">
             Ryan is a proud <a class="inline-accent-link" href="http://en.wikipedia.org/wiki/Hoosier" target="_blank" rel="noopener">Hoosier</a> living in Reading, MA who improves the lives of students, educators, and families through EdTech during the day and tries his darnedest to be a superhero to his family all the time.
           </p>

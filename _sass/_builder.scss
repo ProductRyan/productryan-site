@@ -1238,15 +1238,24 @@
   padding: 52px 0 40px;
 }
 
+.about-headline {
+  max-width: 780px;
+  margin-bottom: 24px;
+}
+
 .about-hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 260px;
-  gap: 48px;
-  align-items: center;
+  grid-template-columns: minmax(0, 1fr) 190px;
+  gap: 40px;
+  align-items: start;
+}
+
+.about-bio-copy .builder-lead {
+  max-width: 680px;
 }
 
 .about-portrait {
-  width: 260px;
+  width: 190px;
   aspect-ratio: 1 / 1;
   border-radius: 14px;
   overflow: hidden;
@@ -1272,7 +1281,7 @@
 
   .about-portrait {
     order: -1;
-    width: 156px;
+    width: 152px;
     justify-self: start;
   }
 }
