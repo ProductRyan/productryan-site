@@ -320,7 +320,7 @@ description: "AI-native software projects, rapid prototypes, and GitHub engineer
     </section>
 
     <!-- HOW I BUILD WITH AI -->
-    <section id="approach" class="builder-section" aria-labelledby="approach-heading">
+    <section id="approach" class="builder-section builder-section--last" aria-labelledby="approach-heading">
       <div class="section-header">
         <div>
           <h2 id="approach-heading" class="section-title">How I Build with AI</h2>
@@ -353,36 +353,13 @@ description: "AI-native software projects, rapid prototypes, and GitHub engineer
           </p>
         </div>
       </div>
-    </section>
-
-    <!-- EXECUTIVE TRACK RECORD BRIDGE -->
-    <section id="impact" class="builder-section builder-section--last" aria-labelledby="impact-heading">
-      <div class="section-header">
-        <div>
-          <h2 id="impact-heading" class="section-title">Product Leadership at Scale</h2>
-          <p class="section-subtitle">
-            Hands-on building grounded in a decade and a half of leading mission-critical EdTech platforms, teams, and P&amp;Ls.
-          </p>
-        </div>
-      </div>
-
-      <div class="impact-grid">
-        {%- for item in site.data.career_impact -%}
-        <a href="{{ item.url }}" class="impact-card" target="_blank" rel="noopener">
-          <span class="impact-metric">{{ item.metric }}</span>
-          <h3 class="impact-org">{{ item.org }}</h3>
-          <p class="impact-role">{{ item.role }}</p>
-          <p class="impact-summary">{{ item.summary }}</p>
-        </a>
-        {%- endfor -%}
-      </div>
 
       <div class="builder-cta-bar">
         <p class="builder-cta-text">
-          <strong>Hiring a hands-on product leader?</strong> Let&rsquo;s talk about building AI-native products and teams.
+          <strong>Hiring a hands-on product leader?</strong> Read more about my leadership track record or connect directly.
         </p>
         <div class="builder-cta-links">
-          <a href="{{ '/about/' | relative_url }}" class="btn-secondary">Read Bio</a>
+          <a href="{{ '/about/' | relative_url }}" class="btn-secondary">About &amp; Leadership</a>
           <a href="https://www.linkedin.com/in/productryan/" class="btn-primary" target="_blank" rel="noopener">Connect on LinkedIn</a>
           <a href="{{ gh_meta.profileUrl }}" class="btn-ghost" target="_blank" rel="noopener">GitHub &rarr;</a>
         </div>
