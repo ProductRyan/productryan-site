@@ -7,7 +7,7 @@
   featured: true
   spotlight: true
   image: /assets/images/builder/pocket-coaster-tycoon.jpg
-  image_alt: "Editorial isometric illustration of wooden and steel looping roller coasters on a green park tile grid"
+  image_alt: "Hand-inked architectural drafting illustration of isometric wooden and steel looping roller coasters against a forest-green blueprint grid with corner registration ticks"
   timeframe: "Dec 2026"
   visibility: public-live
   visibility_label: "Live PWA + Repo"
@@ -36,7 +36,7 @@
   featured: true
   spotlight: false
   image: /assets/images/builder/game-on.jpg
-  image_alt: "Editorial illustration of minimalist stadium floodlights, broadcast signal arcs, and clean live schedule cards"
+  image_alt: "Hand-inked architectural drafting illustration of a vintage sports arena oval with stadium floodlights, court lines, and a forest-green blueprint grid with corner registration ticks"
   timeframe: "Nov 2026"
   visibility: private
   visibility_label: "Private Repo"
