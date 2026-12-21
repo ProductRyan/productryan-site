@@ -222,32 +222,6 @@
   max-width: 720px;
 }
 
-.builder-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin: 0 0 14px;
-  font-family: var(--b-font-mono);
-  font-size: 0.72rem;
-  font-weight: 500;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: var(--b-accent);
-  padding: 4px 10px;
-  border: 1px solid var(--b-accent-border);
-  background-color: var(--b-accent-soft);
-  border-radius: 2px;
-}
-
-.builder-eyebrow::before {
-  content: "";
-  width: 6px;
-  height: 6px;
-  background-color: var(--b-rust);
-  display: inline-block;
-  flex: 0 0 6px;
-}
-
 .builder-title {
   margin: 0 0 18px;
   font-family: var(--b-font-display);

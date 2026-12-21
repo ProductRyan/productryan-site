@@ -13,7 +13,6 @@ description: "About Ryan O'Connell — EdTech product leader, hands-on AI builde
 
     <!-- ABOUT HERO -->
     <section class="builder-hero subpage-hero" aria-labelledby="about-title">
-      <p class="builder-eyebrow">Sheet 02 &middot; Ryan O&rsquo;Connell &middot; About &amp; Bio</p>
       <h1 id="about-title" class="builder-title subpage-title about-headline">Product leader, builder, and proud Hoosier.</h1>
       <div class="about-hero-grid">
         <div class="about-bio-copy">
