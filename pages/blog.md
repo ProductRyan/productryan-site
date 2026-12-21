@@ -30,7 +30,6 @@ description: "Personal blog articles by Ryan O'Connell on product management, tr
     <section class="builder-section builder-section--last" aria-labelledby="articles-heading">
       <div class="section-header">
         <div>
-          <span class="section-fig-label">Fig. 01 &middot; Published Essays</span>
           <h2 id="articles-heading" class="section-title">Articles</h2>
           <p class="section-subtitle">
             Archive of posts spanning EdTech, travel tips, hardware tinkering, and personal essays.
