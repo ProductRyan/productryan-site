@@ -1,0 +1,226 @@
+- id: pocket-coaster-tycoon
+  name: "Pocket Coaster Tycoon"
+  tagline: "Isometric 2.5D roller coaster builder, physics & business simulator PWA"
+  description: "iPhone-optimized RollerCoaster Tycoon-inspired coaster builder featuring 5 classic coaster types, a rotatable 2:1 dimetric Canvas 2D renderer, coupled multi-car train physics with real-time G-forces, OpenRCT2-faithful Excitement/Intensity/Nausea ratings, and 6 curated business challenges."
+  category: apps-games
+  category_label: "Apps & Games"
+  featured: true
+  spotlight: true
+  image: /assets/images/builder/pocket-coaster-tycoon.jpg
+  image_alt: "Hand-inked architectural drafting illustration of isometric wooden and steel looping roller coasters against a forest-green blueprint grid with corner registration ticks"
+  timeframe: "Dec 2026"
+  visibility: public-live
+  visibility_label: "Live PWA + Repo"
+  ai_technique: "Spec-driven multi-milestone agentic engineering — authored a 69-requirement specification (PROJECT.md) paired with automated Vitest unit tests and Playwright E2E checks to keep complex physics and rendering regressions in check."
+  highlights:
+    - "5 classic coaster types & 5 physics-verified starter blueprints"
+    - "Real-time Vertical/Lateral/Longitudinal G-forces & crash physics"
+    - "Installable iPhone PWA with offline persistence & challenge medals"
+  stack:
+    - TypeScript
+    - React 19
+    - Canvas 2D
+    - Vite PWA
+    - Zustand
+    - Vitest
+    - Playwright
+  live_url: "https://productryan.github.io/pocket-coaster-tycoon/"
+  repo_url: "https://github.com/ProductRyan/pocket-coaster-tycoon"
+
+- id: game-on
+  name: "Game-On"
+  tagline: "Personalized sports stream listing with zero ads or tracking"
+  description: "A streamlined sports schedule and stream directory built for speed and clarity — no ad clutter, no tracking scripts, just the live games and broadcast links that matter on a given night."
+  category: apps-games
+  category_label: "Apps & Games"
+  featured: true
+  spotlight: false
+  image: /assets/images/builder/game-on.jpg
+  image_alt: "Hand-inked architectural drafting illustration of a vintage sports arena oval with stadium floodlights, court lines, and a forest-green blueprint grid with corner registration ticks"
+  timeframe: "Nov 2026"
+  visibility: private
+  visibility_label: "Private Repo"
+  ai_technique: "Rapid concept-to-app AI scaffolding and iterative UI refinement to turn a personal daily annoyance into a clean, focused utility in days rather than weeks."
+  highlights:
+    - "Distraction-free personal broadcast schedule"
+    - "Zero third-party trackers or ad overlays"
+  stack:
+    - TypeScript
+    - Web App
+    - AI-Assisted Build
+    - Private Repo
+
+- id: 10-box
+  name: "10-Box"
+  tagline: "Mobile-first New England candlepin bowling scorekeeper"
+  description: "Purpose-built scorekeeping web app for candlepin bowling with a custom dialpad entry UI, strict 3-ball rule validation (strikes, spares, gutters, and illegal-entry prevention), automatic bowler rotation, nearby alley tagging via Google Maps data, and native mobile share-sheet scorecards."
+  category: apps-games
+  category_label: "Apps & Games"
+  featured: true
+  spotlight: false
+  image: /assets/images/builder/ten-box.jpg
+  image_alt: "Editorial illustration of three slender New England candlepin bowling pins, small charcoal balls, and a 10-frame scorecard grid"
+  timeframe: "Nov–Dec 2026"
+  visibility: private
+  visibility_label: "Private Repo"
+  ai_technique: "Domain-rule-first prompting & full-stack AI iteration — encoded authentic 3-ball candlepin scoring logic and thumb-zone mobile ergonomics directly from a product spec into a working web app."
+  highlights:
+    - "Rule-enforced 3-ball candlepin dialpad & auto-advance"
+    - "Alley metadata lookup & one-tap share-sheet scorecards"
+  stack:
+    - TypeScript
+    - Mobile-First Web
+    - Google Maps
+    - Web Share API
+    - Private Repo
+
+- id: itemizer
+  name: "Itemizer"
+  tagline: "Multimodal AI receipt capture & tax itemization ledger"
+  description: "Personal tax itemization pipeline in active use — snap photos of receipts, archive originals to Google Drive automatically, extract and categorize line items with Gemini vision, and append structured rows straight into a Google Sheets ledger."
+  category: ai-productivity
+  category_label: "AI & Productivity"
+  featured: false
+  spotlight: false
+  timeframe: "Apr–Dec 2026"
+  visibility: private
+  visibility_label: "Private Repo"
+  ai_technique: "End-to-end multimodal LLM workflow connecting Gemini structured vision extraction directly to Google Drive and Google Sheets APIs."
+  highlights:
+    - "Photo-to-ledger receipt digitization in seconds"
+    - "Automated Drive backup paired with categorized Sheet entries"
+  stack:
+    - Gemini Vision
+    - Google Drive API
+    - Google Sheets
+    - TypeScript
+
+- id: docling-lens
+  name: "Docling Lens"
+  tagline: "Local Apple Silicon PDF-to-semantic-HTML converter"
+  description: "Web PDF detector and converter that transforms dense, inaccessible PDFs into clean, semantic HTML using local AI acceleration on Apple Silicon."
+  category: ai-productivity
+  category_label: "AI & Productivity"
+  featured: false
+  spotlight: false
+  timeframe: "Dec 2026"
+  visibility: prototype
+  visibility_label: "Prototype"
+  ai_technique: "On-device local AI document parsing focused on privacy-preserving digital accessibility — directly informed by K-12 and higher-ed WCAG remediation challenges."
+  highlights:
+    - "Hardware-accelerated local inference on Apple Silicon"
+    - "Outputs clean semantic HTML instead of flat text dumps"
+  stack:
+    - Docling
+    - Apple Silicon ML
+    - Semantic HTML
+    - Accessibility
+
+- id: md-highlighter
+  name: "MD Highlighter"
+  tagline: "Inline commenting for Markdown across GitHub & VS Code"
+  description: "Chrome and VS Code extension pair (evolved from the Markdown Reviewer web prototype) that brings inline highlighting, threaded comments, and approval notation to .md files in both GitHub pull requests and the IDE."
+  category: dev-tools
+  category_label: "Dev Tools"
+  featured: false
+  spotlight: false
+  timeframe: "Mar–Apr 2026"
+  visibility: public
+  visibility_label: "Public Repo"
+  ai_technique: "Built specifically for AI-native engineering workflows where Markdown PRDs, architecture plans, and agent instructions are primary artifacts reviewed by humans and agents alike."
+  highlights:
+    - "Bridges browser-based GitHub review with local IDE editing"
+    - "Originated from an AI-built Markdown Reviewer web prototype"
+  stack:
+    - Chrome Extension
+    - VS Code Extension
+    - Markdown
+    - GitHub
+  repo_url: "https://github.com/ProductRyan/md-highlighter"
+
+- id: school-delay-alert-suite
+  name: "School Delay Admin & Alert Manager"
+  tagline: "High-stakes K-12 crisis & weather-delay UX prototypes"
+  description: "Pair of district administrator prototypes — a high-contrast, foolproof weather-delay control panel and an enhanced urgent-alert modal with inline severity guidance to prevent misconfigured school notifications."
+  category: edtech-prototypes
+  category_label: "EdTech Prototypes"
+  featured: false
+  spotlight: false
+  timeframe: "Jan–Aug 2026"
+  visibility: prototype
+  visibility_label: "Prototype"
+  ai_technique: "Code-as-wireframe rapid prototyping in React, TypeScript, and Gemini to test mission-critical administrator workflows interactively instead of reviewing static slide mocks."
+  highlights:
+    - "High-contrast error-resistant delay confirmation flows"
+    - "Contextual tooltips educating admins on alert severity levels"
+  stack:
+    - React
+    - TypeScript
+    - Gemini API
+    - Crisis UX
+
+- id: meeting-intelligence-suite
+  name: "MeetingRefine & ZoomScribe AI"
+  tagline: "Context-aware transcript cleanup & executive summaries"
+  description: "Pair of AI meeting intelligence utilities that record system/mic audio or ingest raw transcripts, repair speaker diarization using domain context (attendee names and org glossary), and produce crisp structured summaries."
+  category: ai-productivity
+  category_label: "AI & Productivity"
+  featured: false
+  spotlight: false
+  timeframe: "Jan 2026"
+  visibility: prototype
+  visibility_label: "Prototype"
+  ai_technique: "Context-injected LLM post-processing and speaker-attribution workflows designed to turn messy leadership meeting transcripts into clear decisions and action items."
+  highlights:
+    - "Fixes diarization errors using attendee & domain context"
+    - "Dual-channel capture concepts for system + mic audio"
+  stack:
+    - Gemini API
+    - React
+    - TypeScript
+    - Audio / Transcripts
+
+- id: product-wireframe-suite
+  name: "SketchMsg Author & Live Activity Wireframes"
+  tagline: "Clickable low-fidelity discovery artifacts"
+  description: "Interactive product discovery explorations — including a PaperCSS-styled WYSIWYG message authoring tool with live mobile preview and analytics, plus an iOS Live Activity wireframe for real-time match tracking."
+  category: edtech-prototypes
+  category_label: "EdTech Prototypes"
+  featured: false
+  spotlight: false
+  timeframe: "Feb 2026"
+  visibility: prototype
+  visibility_label: "Prototype"
+  ai_technique: "AI-accelerated product discovery — moving from a whiteboard sketch to a clickable browser artifact in minutes to align design, engineering, and stakeholders."
+  highlights:
+    - "PaperCSS low-fi framing keeps reviews focused on workflow"
+    - "Live mobile preview accelerates early stakeholder feedback"
+  stack:
+    - React
+    - PaperCSS
+    - Interactive Prototyping
+    - Mobile UX
+
+- id: productryan-site
+  name: "ProductRyan.com"
+  tagline: "Jekyll personal site with automated GitHub activity sync"
+  description: "Personal site migrated from WordPress to Jekyll on GitHub Pages with custom domain routing, automated GitHub Actions builds, and this AI-maintained builder portfolio and contribution visualizer."
+  category: dev-tools
+  category_label: "Dev Tools"
+  featured: false
+  spotlight: false
+  timeframe: "Dec 2025–2026"
+  visibility: public-live
+  visibility_label: "Live Site + Repo"
+  ai_technique: "AI-assisted migration, responsive media cleanup, automated GitHub GraphQL contribution sync, and continuous PR-driven iteration."
+  highlights:
+    - "Zero-plugin GitHub Pages build via Jekyll & GitHub Actions"
+    - "Real GraphQL contribution data synced into _data/ JSON"
+  stack:
+    - Jekyll
+    - Liquid
+    - SCSS
+    - Vanilla JS
+    - GitHub Actions
+  live_url: "https://productryan.com"
+  repo_url: "https://github.com/ProductRyan/productryan-site"

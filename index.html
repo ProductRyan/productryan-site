@@ -1,6 +1,369 @@
 ---
-layout: home
-title: "Ryan O'Connell"
+layout: builder
+title: "Builder Portfolio"
+description: "AI-native software projects, rapid prototypes, and GitHub engineering activity by Ryan O'Connell — senior product leader and hands-on builder."
 ---
 
-<p>A place for thoughts, observations, and projects.</p>
+{%- assign rolling = site.data.github_contributions.windows.rolling -%}
+{%- assign gh_meta = site.data.github_contributions.meta -%}
+{%- assign all_projects = site.data.projects -%}
+{%- assign featured_projects = all_projects | where: "featured", true -%}
+{%- assign more_projects = all_projects | where: "featured", false -%}
+
+<div class="builder-page">
+  <div class="builder-container">
+
+    <!-- HERO -->
+    <section class="builder-hero" aria-labelledby="builder-hero-title">
+      <div class="builder-hero-copy">
+        <h1 id="builder-hero-title" class="builder-title">Product leader who builds.</h1>
+        <p class="builder-lead">
+          15+ years scaling EdTech products paired with daily hands-on AI engineering &mdash; shipping working PWAs, multimodal AI pipelines, developer extensions, and interactive prototypes that turn ideas into reality fast.
+        </p>
+        <div class="builder-hero-actions">
+          <a href="#projects" class="btn-primary" id="cta-browse-projects">Browse Projects</a>
+          <a href="{{ gh_meta.profileUrl }}" class="btn-secondary" id="cta-github" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub @{{ gh_meta.username }}
+          </a>
+          <a href="https://www.linkedin.com/in/productryan/" class="btn-ghost" id="cta-linkedin" target="_blank" rel="noopener">LinkedIn &rarr;</a>
+        </div>
+      </div>
+
+      <dl class="telemetry-strip" aria-label="Builder activity summary">
+        <div class="telemetry-item">
+          <dt class="telemetry-label">Contributions (12 mo)</dt>
+          <dd class="telemetry-value">{{ rolling.totalContributions }}</dd>
+          <dd class="telemetry-sub">{{ rolling.privateContributions }} private &amp; internal</dd>
+        </div>
+        <div class="telemetry-item">
+          <dt class="telemetry-label">YoY Output</dt>
+          <dd class="telemetry-value telemetry-accent">{{ gh_meta.yoyMultiplier }}</dd>
+          <dd class="telemetry-sub">{{ gh_meta.yoyFrom }} &rarr; {{ gh_meta.yoyTo }} (2025 to 2026)</dd>
+        </div>
+        <div class="telemetry-item">
+          <dt class="telemetry-label">Cataloged Builds</dt>
+          <dd class="telemetry-value">{{ all_projects | size }}</dd>
+          <dd class="telemetry-sub">Apps, AI tools &amp; prototypes</dd>
+        </div>
+        <div class="telemetry-item">
+          <dt class="telemetry-label">Active Shipping Days</dt>
+          <dd class="telemetry-value">{{ rolling.activeDays }}</dd>
+          <dd class="telemetry-sub">Peak {{ rolling.peakDay.count }} in one day</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- GITHUB CONTRIBUTION GRID -->
+    <section id="activity" class="builder-section" aria-labelledby="activity-heading">
+      <div class="section-header">
+        <div>
+          <h2 id="activity-heading" class="section-title">GitHub Activity</h2>
+          <p class="section-subtitle">
+            Real contribution history from <a href="{{ gh_meta.profileUrl }}" target="_blank" rel="noopener">@{{ gh_meta.username }}</a>, including private product prototypes and internal tooling.
+          </p>
+        </div>
+        <div class="period-tabs" role="tablist" aria-label="Contribution time range">
+          <button type="button" class="period-tab is-active" role="tab" aria-selected="true" data-period="rolling" id="period-rolling">
+            Past 12 Months
+          </button>
+          <button type="button" class="period-tab" role="tab" aria-selected="false" data-period="y2026" id="period-y2026">
+            2026
+          </button>
+          <button type="button" class="period-tab" role="tab" aria-selected="false" data-period="y2025" id="period-y2025">
+            2025
+          </button>
+        </div>
+      </div>
+
+      <div class="contrib-card">
+        <div class="contrib-card-top">
+          <div class="contrib-headline-wrap">
+            <p class="contrib-headline" id="contrib-headline" aria-live="polite">
+              <strong id="contrib-total">{{ rolling.totalContributions }}</strong>
+              <span id="contrib-period-label">{{ rolling.label }}</span>
+            </p>
+            <p class="contrib-split" id="contrib-split">
+              {{ rolling.privateContributions }} private &amp; internal &middot; {{ rolling.publicContributions }} public
+            </p>
+          </div>
+          <div class="contrib-meta-row" aria-label="Period statistics">
+            <div class="contrib-stat">
+              <span class="contrib-stat-label">Active days</span>
+              <span class="contrib-stat-value" id="stat-active-days">{{ rolling.activeDays }}</span>
+            </div>
+            <div class="contrib-stat">
+              <span class="contrib-stat-label">Longest streak</span>
+              <span class="contrib-stat-value" id="stat-longest-streak">{{ rolling.longestStreak.days }} days</span>
+            </div>
+            <div class="contrib-stat">
+              <span class="contrib-stat-label">Peak day</span>
+              <span class="contrib-stat-value" id="stat-peak-day">{{ rolling.peakDay.count }} ({{ rolling.peakDay.date | date: "%b %-d" }})</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contrib-grid-scroll" id="contrib-grid-scroll">
+          <div class="contrib-grid-inner">
+            <div class="contrib-months" id="contrib-months" aria-hidden="true"></div>
+            <div class="contrib-body">
+              <div class="contrib-weekdays" aria-hidden="true">
+                <span></span>
+                <span>Mon</span>
+                <span></span>
+                <span>Wed</span>
+                <span></span>
+                <span>Fri</span>
+                <span></span>
+              </div>
+              <div class="contrib-weeks" id="contrib-weeks" role="grid" aria-label="GitHub contribution calendar">
+                {%- for week in rolling.weeks -%}
+                <div class="contrib-week" role="row">
+                  {%- for day in week.days -%}
+                  <span class="contrib-cell level-{{ day.level }}"
+                        role="gridcell"
+                        tabindex="0"
+                        data-date="{{ day.date }}"
+                        data-count="{{ day.count }}"
+                        aria-label="{{ day.count }} contributions on {{ day.date }}"></span>
+                  {%- endfor -%}
+                </div>
+                {%- endfor -%}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contrib-card-footer">
+          <p class="contrib-sync-note">
+            Synced {{ gh_meta.syncedAt }} via GitHub GraphQL &middot; <a href="{{ gh_meta.profileUrl }}" target="_blank" rel="noopener">View on GitHub</a>
+          </p>
+          <div class="contrib-legend" aria-hidden="true">
+            <span>Less</span>
+            <span class="contrib-legend-swatch level-0"></span>
+            <span class="contrib-legend-swatch level-1"></span>
+            <span class="contrib-legend-swatch level-2"></span>
+            <span class="contrib-legend-swatch level-3"></span>
+            <span class="contrib-legend-swatch level-4"></span>
+            <span>More</span>
+          </div>
+        </div>
+
+        <!-- Monthly Cadence Strip -->
+        <div class="cadence-wrap">
+          <div class="cadence-header">
+            <span class="cadence-title">Monthly Shipping Cadence</span>
+            <span class="cadence-note" id="cadence-range">{{ rolling.dateStart | date: "%b %Y" }} &ndash; {{ rolling.dateEnd | date: "%b %Y" }}</span>
+          </div>
+          <div class="cadence-bars" id="cadence-bars" role="img" aria-label="Monthly contribution totals bar chart"></div>
+        </div>
+      </div>
+
+      <div id="contrib-tooltip" class="contrib-tooltip" role="tooltip" hidden></div>
+
+      <script type="application/json" id="github-contributions-data">{{ site.data.github_contributions | jsonify }}</script>
+    </section>
+
+    <!-- PROJECT CATALOG -->
+    <section id="projects" class="builder-section" aria-labelledby="projects-heading">
+      <div class="section-header section-header-stack">
+        <div>
+          <h2 id="projects-heading" class="section-title">Selected Builds &amp; Prototypes</h2>
+          <p class="section-subtitle">
+            Consumer web apps, AI automation pipelines, developer extensions, and interactive EdTech discovery artifacts &mdash; built hands-on with modern AI workflows.
+          </p>
+        </div>
+        <div class="filter-toolbar">
+          <div class="filter-pills" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-pill is-active" id="filter-all" data-filter="all" aria-pressed="true">
+              All <span class="filter-count">{{ all_projects | size }}</span>
+            </button>
+            <button type="button" class="filter-pill" id="filter-apps-games" data-filter="apps-games" aria-pressed="false">
+              Apps &amp; Games <span class="filter-count">{{ all_projects | where: "category", "apps-games" | size }}</span>
+            </button>
+            <button type="button" class="filter-pill" id="filter-ai-productivity" data-filter="ai-productivity" aria-pressed="false">
+              AI &amp; Productivity <span class="filter-count">{{ all_projects | where: "category", "ai-productivity" | size }}</span>
+            </button>
+            <button type="button" class="filter-pill" id="filter-edtech-prototypes" data-filter="edtech-prototypes" aria-pressed="false">
+              EdTech Prototypes <span class="filter-count">{{ all_projects | where: "category", "edtech-prototypes" | size }}</span>
+            </button>
+            <button type="button" class="filter-pill" id="filter-dev-tools" data-filter="dev-tools" aria-pressed="false">
+              Dev Tools <span class="filter-count">{{ all_projects | where: "category", "dev-tools" | size }}</span>
+            </button>
+          </div>
+          <p class="filter-status" id="filter-status" aria-live="polite">
+            Showing {{ all_projects | size }} of {{ all_projects | size }} projects
+          </p>
+        </div>
+      </div>
+
+      <!-- Featured Builds -->
+      <div class="catalog-group" id="featured-group">
+        <h3 class="catalog-group-label" id="featured-group-label">Featured Builds</h3>
+
+        <div class="featured-grid">
+          {%- for project in featured_projects -%}
+          <article class="project-card project-card--featured{% if project.spotlight %} project-card--spotlight{% endif %}"
+                   data-category="{{ project.category }}"
+                   data-project-id="{{ project.id }}"
+                   id="project-{{ project.id }}">
+            {%- if project.image -%}
+            <div class="project-media">
+              {%- if project.live_url -%}
+              <a href="{{ project.live_url }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img src="{{ project.image | relative_url }}" alt="{{ project.image_alt | escape }}" loading="{% if project.spotlight %}eager{% else %}lazy{% endif %}" width="1200" height="675">
+              </a>
+              {%- else -%}
+              <img src="{{ project.image | relative_url }}" alt="{{ project.image_alt | escape }}" loading="lazy" width="1200" height="675">
+              {%- endif -%}
+            </div>
+            {%- endif -%}
+            <div class="project-content">
+              <div class="project-meta-top">
+                <span class="project-badge project-badge--{{ project.visibility }}">{{ project.visibility_label }}</span>
+                <span class="project-timeframe">{{ project.timeframe }}</span>
+              </div>
+              <h4 class="project-name">{{ project.name }}</h4>
+              <p class="project-tagline">{{ project.tagline }}</p>
+              <p class="project-desc">{{ project.description }}</p>
+
+              {%- if project.highlights and project.spotlight -%}
+              <ul class="project-highlights">
+                {%- for item in project.highlights -%}
+                <li>{{ item }}</li>
+                {%- endfor -%}
+              </ul>
+              {%- endif -%}
+
+              <div class="project-ai-note">
+                <span class="project-ai-label">AI Technique</span>
+                <p>{{ project.ai_technique }}</p>
+              </div>
+
+              <div class="project-bottom">
+                <ul class="stack-list" aria-label="Technology stack">
+                  {%- for tech in project.stack -%}
+                  <li class="stack-tag">{{ tech }}</li>
+                  {%- endfor -%}
+                </ul>
+                {%- if project.live_url or project.repo_url -%}
+                <div class="project-links">
+                  {%- if project.live_url -%}
+                  <a href="{{ project.live_url }}" class="project-link project-link--primary" target="_blank" rel="noopener">
+                    Play Live &rarr;
+                  </a>
+                  {%- endif -%}
+                  {%- if project.repo_url -%}
+                  <a href="{{ project.repo_url }}" class="project-link" target="_blank" rel="noopener">
+                    Source Repo
+                  </a>
+                  {%- endif -%}
+                </div>
+                {%- endif -%}
+              </div>
+            </div>
+          </article>
+          {%- endfor -%}
+        </div>
+      </div>
+
+      <!-- More Builds & Prototypes -->
+      <div class="catalog-group" id="more-group">
+        <h3 class="catalog-group-label" id="more-group-label">Tools, Pipelines &amp; Prototypes</h3>
+        <div class="catalog-grid">
+          {%- for project in more_projects -%}
+          <article class="project-card"
+                   data-category="{{ project.category }}"
+                   data-project-id="{{ project.id }}"
+                   id="project-{{ project.id }}">
+            <div class="project-content">
+              <div class="project-meta-top">
+                <span class="project-badge project-badge--{{ project.visibility }}">{{ project.visibility_label }}</span>
+                <span class="project-timeframe">{{ project.category_label }} &middot; {{ project.timeframe }}</span>
+              </div>
+              <h4 class="project-name">{{ project.name }}</h4>
+              <p class="project-tagline">{{ project.tagline }}</p>
+              <p class="project-desc">{{ project.description }}</p>
+
+              <div class="project-ai-note">
+                <span class="project-ai-label">AI Technique</span>
+                <p>{{ project.ai_technique }}</p>
+              </div>
+
+              <div class="project-bottom">
+                <ul class="stack-list" aria-label="Technology stack">
+                  {%- for tech in project.stack -%}
+                  <li class="stack-tag">{{ tech }}</li>
+                  {%- endfor -%}
+                </ul>
+                {%- if project.live_url or project.repo_url -%}
+                <div class="project-links">
+                  {%- if project.live_url -%}
+                  <a href="{{ project.live_url }}" class="project-link project-link--primary" target="_blank" rel="noopener">
+                    Visit Site &rarr;
+                  </a>
+                  {%- endif -%}
+                  {%- if project.repo_url -%}
+                  <a href="{{ project.repo_url }}" class="project-link" target="_blank" rel="noopener">
+                    Source Repo
+                  </a>
+                  {%- endif -%}
+                </div>
+                {%- endif -%}
+              </div>
+            </div>
+          </article>
+          {%- endfor -%}
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW I BUILD WITH AI -->
+    <section id="approach" class="builder-section builder-section--last" aria-labelledby="approach-heading">
+      <div class="section-header">
+        <div>
+          <h2 id="approach-heading" class="section-title">How I Build with AI</h2>
+          <p class="section-subtitle">
+            AI isn&rsquo;t a slide-deck talking point &mdash; it&rsquo;s how I validate product bets faster, keep engineering standards sharp, and modernize product teams.
+          </p>
+        </div>
+      </div>
+
+      <div class="approach-grid">
+        <div class="approach-item">
+          <span class="approach-num">01</span>
+          <h3 class="approach-title">Spec-Driven Agentic Engineering</h3>
+          <p class="approach-text">
+            For complex builds like Pocket Coaster Tycoon, I start with structured requirements, invariants, and automated unit + E2E test suites so AI coding agents can ship multi-milestone features reliably without regressions.
+          </p>
+        </div>
+        <div class="approach-item">
+          <span class="approach-num">02</span>
+          <h3 class="approach-title">Code as the New Wireframe</h3>
+          <p class="approach-text">
+            Instead of debating static mockups for weeks, I prototype working React and TypeScript flows &mdash; like weather-delay dashboards and alert modals &mdash; to put real edge cases in front of stakeholders on day one.
+          </p>
+        </div>
+        <div class="approach-item">
+          <span class="approach-num">03</span>
+          <h3 class="approach-title">Practical AI Tooling &amp; SDLC Evolution</h3>
+          <p class="approach-text">
+            From multimodal receipt pipelines to Markdown review extensions and local Apple Silicon PDF accessibility tools, I build targeted utilities that remove friction across personal workflows and product-engineering teams.
+          </p>
+        </div>
+      </div>
+
+      <div class="builder-cta-bar">
+        <p class="builder-cta-text">
+          <strong>Hiring a hands-on product leader?</strong> Read more about my leadership track record or connect directly.
+        </p>
+        <div class="builder-cta-links">
+          <a href="{{ '/about/' | relative_url }}" class="btn-secondary">About &amp; Leadership</a>
+          <a href="https://www.linkedin.com/in/productryan/" class="btn-primary" target="_blank" rel="noopener">Connect on LinkedIn</a>
+          <a href="{{ gh_meta.profileUrl }}" class="btn-ghost" target="_blank" rel="noopener">GitHub &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</div>

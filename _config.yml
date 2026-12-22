@@ -2,8 +2,8 @@
 lang: en
 timezone: UTC
 title: "Ryan O'Connell"
-tagline: "Thoughts and observations on product management, travel, and life."
-description: "Thoughts and observations on product management, travel, and life."
+tagline: "Product leader and AI builder — apps, prototypes, and writing on product, travel, and life."
+description: "Product leader and AI builder — apps, prototypes, and writing on product, travel, and life."
 author: Ryan
 copyright: "© 2024 ProductRyan. All rights reserved."
 url: https://productryan.com
@@ -20,11 +20,14 @@ theme: minima
 
 # Navigation links displayed in the Minima header
 header_pages:
+  - pages/blog.md
   - pages/about.md
 
 # Theme-specific settings
 minima:
   social_links:
+    - platform: github
+      user_url: https://github.com/ProductRyan
     - platform: linkedin
       user_url: https://www.linkedin.com/in/productryan/
 
